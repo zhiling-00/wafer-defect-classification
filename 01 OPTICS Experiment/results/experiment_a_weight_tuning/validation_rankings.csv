@@ -1,0 +1,14 @@
+Exp,Experiment,Input,Validation Macro-F1,Validation Accuracy
+11,Original + W4 map + Dual-Branch CNN + Standard Mamba,raw_w4_dual,0.983037,0.982988
+12,Original + W5 map + Dual-Branch CNN + Standard Mamba,raw_w5_dual,0.982666,0.982638
+9,Original + W2 map + Dual-Branch CNN + Standard Mamba,raw_w2_dual,0.982329,0.982287
+13,Original + W6 map + Dual-Branch CNN + Standard Mamba,raw_w6_dual,0.982076,0.981936
+8,Original + W1 map + Dual-Branch CNN + Standard Mamba,raw_w1_dual,0.981842,0.981761
+10,Original + W3 map + Dual-Branch CNN + Standard Mamba,raw_w3_dual,0.981803,0.981761
+2,W1 map + CNN + Standard Mamba,w1,0.976488,0.977376
+4,W3 map + CNN + Standard Mamba,w3,0.976351,0.977201
+7,W6 map + CNN + Standard Mamba,w6,0.976297,0.977201
+1,Original map + CNN + Standard Mamba,raw,0.976144,0.977026
+5,W4 map + CNN + Standard Mamba,w4,0.975764,0.976675
+6,W5 map + CNN + Standard Mamba,w5,0.975648,0.976499
+3,W2 map + CNN + Standard Mamba,w2,0.975603,0.976499

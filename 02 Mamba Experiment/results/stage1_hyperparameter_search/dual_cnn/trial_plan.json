@@ -1,0 +1,172 @@
+{
+  "architecture": "dual_cnn",
+  "training_seed": 42,
+  "search_seed": 100,
+  "active_parameters": [
+    "CNN_CHANNELS",
+    "DROPOUT",
+    "LR"
+  ],
+  "trials": [
+    {
+      "trial": 1,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.3,
+        "LR": 0.00039496083008803154
+      }
+    },
+    {
+      "trial": 2,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.1,
+        "LR": 0.00011039555080916297
+      }
+    },
+    {
+      "trial": 3,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.3,
+        "LR": 0.0003948859701897416
+      }
+    },
+    {
+      "trial": 4,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.3,
+        "LR": 0.0008134659543262874
+      }
+    },
+    {
+      "trial": 5,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.3,
+        "LR": 0.00015487862109066038
+      }
+    },
+    {
+      "trial": 6,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.3,
+        "LR": 0.00019263715249682932
+      }
+    },
+    {
+      "trial": 7,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.2,
+        "LR": 0.00038109783255085784
+      }
+    },
+    {
+      "trial": 8,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.2,
+        "LR": 0.00034296366014263733
+      }
+    },
+    {
+      "trial": 9,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.3,
+        "LR": 0.00031764797034541264
+      }
+    },
+    {
+      "trial": 10,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.3,
+        "LR": 0.00031200516151347454
+      }
+    },
+    {
+      "trial": 11,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.3,
+        "LR": 0.0009519670604364038
+      }
+    },
+    {
+      "trial": 12,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.0002098578710696279
+      }
+    },
+    {
+      "trial": 13,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.3,
+        "LR": 0.0006299772921462445
+      }
+    },
+    {
+      "trial": 14,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.3,
+        "LR": 0.0002561638557979981
+      }
+    },
+    {
+      "trial": 15,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.00013540926962791452
+      }
+    },
+    {
+      "trial": 16,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.2,
+        "LR": 0.00012089306000501785
+      }
+    },
+    {
+      "trial": 17,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.1,
+        "LR": 0.00045301963635256584
+      }
+    },
+    {
+      "trial": 18,
+      "config": {
+        "CNN_CHANNELS": 32,
+        "DROPOUT": 0.1,
+        "LR": 0.0006831753248639958
+      }
+    },
+    {
+      "trial": 19,
+      "config": {
+        "CNN_CHANNELS": 48,
+        "DROPOUT": 0.1,
+        "LR": 0.00033428802800280415
+      }
+    },
+    {
+      "trial": 20,
+      "config": {
+        "CNN_CHANNELS": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.00016875123606848878
+      }
+    }
+  ]
+}

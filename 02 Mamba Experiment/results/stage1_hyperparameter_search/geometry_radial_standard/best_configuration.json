@@ -1,0 +1,18 @@
+{
+  "architecture": "geometry_radial_standard",
+  "best_trial": 9,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9868499047875964,
+  "validation_accuracy": 0.9871974745703262,
+  "validation_precision": 0.9874433671968715,
+  "validation_recall": 0.9864354066985646,
+  "best_config": {
+    "N_RADIAL_SECTORS": 16,
+    "CNN_CHANNELS": 64,
+    "D_MODEL": 96,
+    "DROPOUT": 0.3,
+    "LR": 0.0004913948863363945
+  },
+  "best_checkpoint": "/kaggle/working/stage1_random_search/geometry_radial_standard/checkpoints/exp_9_geometry_radial_standard_trial_09_best.pth"
+}

@@ -1,0 +1,16 @@
+{
+  "architecture": "dual_cnn",
+  "best_trial": 13,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9809219924620572,
+  "validation_accuracy": 0.9817607856892319,
+  "validation_precision": 0.9802517338690907,
+  "validation_recall": 0.9820512820512818,
+  "best_config": {
+    "CNN_CHANNELS": 64,
+    "DROPOUT": 0.3,
+    "LR": 0.0006299772921462445
+  },
+  "best_checkpoint": "/kaggle/working/stage1_random_search/dual_cnn/checkpoints/exp_13_dual_cnn_trial_13_best.pth"
+}

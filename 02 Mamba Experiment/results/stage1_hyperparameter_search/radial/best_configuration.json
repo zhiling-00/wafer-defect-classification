@@ -1,0 +1,18 @@
+{
+  "architecture": "radial",
+  "best_trial": 16,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9869028762861535,
+  "validation_accuracy": 0.9868467204489653,
+  "validation_precision": 0.9870142036111474,
+  "validation_recall": 0.9869298245614037,
+  "best_config": {
+    "N_RADIAL_SECTORS": 12,
+    "CNN_CHANNELS": 48,
+    "D_MODEL": 64,
+    "DROPOUT": 0.1,
+    "LR": 0.0009032451196646043
+  },
+  "best_checkpoint": "/kaggle/working/stage1_random_search/radial/checkpoints/exp_16_radial_trial_16_best.pth"
+}

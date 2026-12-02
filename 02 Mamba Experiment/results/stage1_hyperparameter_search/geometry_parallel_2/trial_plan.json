@@ -1,0 +1,214 @@
+{
+  "architecture": "geometry_parallel_2",
+  "training_seed": 42,
+  "search_seed": 100,
+  "active_parameters": [
+    "N_RADIAL_SECTORS",
+    "CNN_CHANNELS",
+    "D_MODEL",
+    "DROPOUT",
+    "LR"
+  ],
+  "trials": [
+    {
+      "trial": 1,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.0001944747588759172
+      }
+    },
+    {
+      "trial": 2,
+      "config": {
+        "N_RADIAL_SECTORS": 8,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 96,
+        "DROPOUT": 0.3,
+        "LR": 0.0003948859701897416
+      }
+    },
+    {
+      "trial": 3,
+      "config": {
+        "N_RADIAL_SECTORS": 8,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 128,
+        "DROPOUT": 0.3,
+        "LR": 0.00048770190007041083
+      }
+    },
+    {
+      "trial": 4,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 96,
+        "DROPOUT": 0.3,
+        "LR": 0.00019263715249682932
+      }
+    },
+    {
+      "trial": 5,
+      "config": {
+        "N_RADIAL_SECTORS": 8,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.00039802676159272183
+      }
+    },
+    {
+      "trial": 6,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 128,
+        "DROPOUT": 0.3,
+        "LR": 0.00031764797034541264
+      }
+    },
+    {
+      "trial": 7,
+      "config": {
+        "N_RADIAL_SECTORS": 4,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.0009946596333749098
+      }
+    },
+    {
+      "trial": 8,
+      "config": {
+        "N_RADIAL_SECTORS": 8,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 128,
+        "DROPOUT": 0.2,
+        "LR": 0.0002098578710696279
+      }
+    },
+    {
+      "trial": 9,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 96,
+        "DROPOUT": 0.3,
+        "LR": 0.0004913948863363945
+      }
+    },
+    {
+      "trial": 10,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 128,
+        "DROPOUT": 0.2,
+        "LR": 0.00013540926962791452
+      }
+    },
+    {
+      "trial": 11,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.1,
+        "LR": 0.0001881797939670699
+      }
+    },
+    {
+      "trial": 12,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.1,
+        "LR": 0.0006831753248639958
+      }
+    },
+    {
+      "trial": 13,
+      "config": {
+        "N_RADIAL_SECTORS": 8,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.0003520063642240655
+      }
+    },
+    {
+      "trial": 14,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 128,
+        "DROPOUT": 0.3,
+        "LR": 0.00021926224214257562
+      }
+    },
+    {
+      "trial": 15,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 128,
+        "DROPOUT": 0.3,
+        "LR": 0.00045389244060114103
+      }
+    },
+    {
+      "trial": 16,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.1,
+        "LR": 0.0009032451196646043
+      }
+    },
+    {
+      "trial": 17,
+      "config": {
+        "N_RADIAL_SECTORS": 16,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.2,
+        "LR": 0.00039549889280492796
+      }
+    },
+    {
+      "trial": 18,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 128,
+        "DROPOUT": 0.2,
+        "LR": 0.00036573583962422866
+      }
+    },
+    {
+      "trial": 19,
+      "config": {
+        "N_RADIAL_SECTORS": 12,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "DROPOUT": 0.1,
+        "LR": 0.0005124115518430641
+      }
+    },
+    {
+      "trial": 20,
+      "config": {
+        "N_RADIAL_SECTORS": 4,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 128,
+        "DROPOUT": 0.1,
+        "LR": 0.00012789556061117122
+      }
+    }
+  ]
+}

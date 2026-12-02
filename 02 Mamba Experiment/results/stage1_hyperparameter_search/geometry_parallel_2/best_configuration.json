@@ -1,0 +1,18 @@
+{
+  "architecture": "geometry_parallel_2",
+  "best_trial": 9,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9868947112630488,
+  "validation_accuracy": 0.9868467204489653,
+  "validation_precision": 0.9870237623765398,
+  "validation_recall": 0.9869298245614034,
+  "best_config": {
+    "N_RADIAL_SECTORS": 16,
+    "CNN_CHANNELS": 64,
+    "D_MODEL": 96,
+    "DROPOUT": 0.3,
+    "LR": 0.0004913948863363945
+  },
+  "best_checkpoint": "/kaggle/working/stage1_random_search/geometry_parallel_2/checkpoints/exp_9_geometry_parallel_2_trial_09_best.pth"
+}

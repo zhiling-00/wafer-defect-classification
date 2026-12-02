@@ -1,0 +1,8 @@
+Exp,Experiment,Input,Test Macro-F1,Test Accuracy
+7,Original + Soft OPTICS map + Dual-Branch CNN + Standard Mamba,raw_soft_dual,0.982835,0.982816
+5,Original + Fixed OPTICS map + Dual-Branch CNN + Standard Mamba,raw_fixed_dual,0.981736,0.981764
+1,Original map + CNN + Standard Mamba,raw,0.981580,0.982115
+6,Original + Adaptive OPTICS map + Dual-Branch CNN + Standard Mamba,raw_adaptive_dual,0.981206,0.981238
+4,Soft OPTICS map + CNN + Standard Mamba,soft,0.978003,0.978257
+2,Fixed OPTICS map + CNN + Standard Mamba,fixed,0.976770,0.977380
+3,Adaptive OPTICS map + CNN + Standard Mamba,adaptive,0.723866,0.722777
