@@ -1,0 +1,46 @@
+# Wafer defect classification research dependencies
+# Reference: Python 3.11 / Linux / CUDA 12.1 model-comparison environment.
+# Not a complete lockfile: only recorded core versions are pinned.
+# Install the matching CUDA PyTorch wheels and build tools first (see README).
+# Then install with: python -m pip install --no-build-isolation -r requirements.txt
+
+# Scientific computing, data preparation, evaluation and statistics
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+tqdm
+openpyxl
+
+# Deep learning: versions recorded in the seven-model search notebook
+# CUDA wheel selection is handled separately; do not replace GPU builds with CPU wheels.
+torch==2.4.1
+torchvision==0.19.1
+mamba-ssm==2.2.5
+timm==1.0.15
+
+# Supporting packages recorded in the historical environment setup
+einops==0.8.1
+transformers==4.50.0
+tokenizers==0.21.1
+Pillow==11.1.0
+requests==2.32.3
+
+# Notebook execution and build tools
+jupyterlab
+ipykernel
+ipython
+packaging
+setuptools
+wheel
+ninja
+
+
+# check its historical environment. If reproducing that exact cell, install
+# mambavision==1.2.0 separately using its original installation instructions
+# The official Vim source and its compatible CUDA extensions (including any
+# required causal-conv1d / selective scan components) are installed separately.
+# See experiments/model_comparison_experiment/third_party/README.md.
+# google.colab is platform-provided; do not install it as a local dependency.
