@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+faster_rcnn,4,0.981753596940932,0.9817607856892319,"{""LR"": 0.0005, ""WEIGHT_DECAY"": 0.001, ""DROPOUT"": 0.2}"

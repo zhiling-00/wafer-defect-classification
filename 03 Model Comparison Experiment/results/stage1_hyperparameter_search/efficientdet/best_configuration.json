@@ -1,0 +1,16 @@
+{
+  "architecture": "efficientdet",
+  "architecture_note": "Classification adaptation of detector backbone; NOT full detection model",
+  "best_trial": 1,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9440196941831741,
+  "validation_accuracy": 0.9451069800070151,
+  "best_config": {
+    "LR": 0.0005,
+    "WEIGHT_DECAY": 0.001,
+    "DROPOUT": 0.1
+  },
+  "best_checkpoint": "/kaggle/working/stage1_seven_model_search/efficientdet/checkpoints/exp_1_efficientdet_trial_01_best.pth",
+  "n_trials": 20
+}

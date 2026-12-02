@@ -1,0 +1,173 @@
+{
+  "architecture": "swin",
+  "n_trials": 20,
+  "search_seed": 100,
+  "train_seed": 42,
+  "active_parameters": [
+    "LR",
+    "WEIGHT_DECAY",
+    "DROPOUT"
+  ],
+  "trials": [
+    {
+      "trial": 1,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 2,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 3,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 4,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 5,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 6,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 7,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 8,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 9,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 10,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 11,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 12,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 13,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 14,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 15,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1
+      }
+    },
+    {
+      "trial": 16,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 17,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 18,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.2
+      }
+    },
+    {
+      "trial": 19,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.3
+      }
+    },
+    {
+      "trial": 20,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.1
+      }
+    }
+  ]
+}

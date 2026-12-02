@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+swin,11,0.9729748487969582,0.9728165555945284,"{""LR"": 0.0001, ""WEIGHT_DECAY"": 0.001, ""DROPOUT"": 0.1}"

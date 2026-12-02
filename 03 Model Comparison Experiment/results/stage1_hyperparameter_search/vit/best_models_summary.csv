@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+vit,12,0.9664298634388577,0.9677306208347948,"{""LR"": 0.0002, ""WEIGHT_DECAY"": 1e-05, ""DROPOUT"": 0.3}"

@@ -1,0 +1,16 @@
+{
+  "architecture": "vim_tiny",
+  "architecture_note": "Image classifier",
+  "best_trial": 1,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9691619749569016,
+  "validation_accuracy": 0.9694843914415996,
+  "best_config": {
+    "LR": 0.0005,
+    "WEIGHT_DECAY": 0.001,
+    "DROPOUT": 0.1
+  },
+  "best_checkpoint": "/kaggle/working/stage1_seven_model_search/vim_tiny/checkpoints/exp_1_vim_tiny_trial_01_best.pth",
+  "n_trials": 20
+}

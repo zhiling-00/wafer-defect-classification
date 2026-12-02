@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+resnet,7,0.9803012754776832,0.980708523325149,"{""LR"": 0.0005, ""WEIGHT_DECAY"": 1e-05, ""DROPOUT"": 0.2}"

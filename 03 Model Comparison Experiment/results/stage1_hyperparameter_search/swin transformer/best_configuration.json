@@ -1,0 +1,16 @@
+{
+  "architecture": "swin",
+  "architecture_note": "Image classifier",
+  "best_trial": 11,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9729748487969582,
+  "validation_accuracy": 0.9728165555945284,
+  "best_config": {
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.001,
+    "DROPOUT": 0.1
+  },
+  "best_checkpoint": "/kaggle/working/stage1_swin_random_search/swin/checkpoints/exp_11_swin_trial_11_best.pth",
+  "n_trials": 20
+}

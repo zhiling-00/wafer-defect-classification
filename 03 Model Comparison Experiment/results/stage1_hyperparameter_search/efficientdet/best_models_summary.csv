@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+efficientdet,1,0.9440196941831741,0.9451069800070151,"{""LR"": 0.0005, ""WEIGHT_DECAY"": 0.001, ""DROPOUT"": 0.1}"

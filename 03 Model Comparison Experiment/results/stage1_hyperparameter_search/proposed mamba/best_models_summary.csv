@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+proposed,12,0.9876086758539595,0.9875482286916871,"{""LR"": 0.0005, ""WEIGHT_DECAY"": 0.0001, ""DROPOUT"": 0.1, ""CNN_CHANNELS"": 32, ""D_MODEL"": 64, ""N_RADIAL_SECTORS"": 16}"

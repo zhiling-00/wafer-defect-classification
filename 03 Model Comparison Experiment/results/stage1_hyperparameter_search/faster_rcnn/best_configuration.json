@@ -1,0 +1,16 @@
+{
+  "architecture": "faster_rcnn",
+  "architecture_note": "Classification adaptation of detector backbone; NOT full detection model",
+  "best_trial": 4,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.981753596940932,
+  "validation_accuracy": 0.9817607856892319,
+  "best_config": {
+    "LR": 0.0005,
+    "WEIGHT_DECAY": 0.001,
+    "DROPOUT": 0.2
+  },
+  "best_checkpoint": "/kaggle/working/stage1_seven_model_search/faster_rcnn/checkpoints/exp_4_faster_rcnn_trial_04_best.pth",
+  "n_trials": 20
+}

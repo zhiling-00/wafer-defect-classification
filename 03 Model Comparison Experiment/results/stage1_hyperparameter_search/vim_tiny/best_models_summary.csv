@@ -1,0 +1,2 @@
+architecture,best_trial,validation_macro_f1,validation_accuracy,best_config
+vim_tiny,1,0.9691619749569016,0.9694843914415996,"{""LR"": 0.0005, ""WEIGHT_DECAY"": 0.001, ""DROPOUT"": 0.1}"

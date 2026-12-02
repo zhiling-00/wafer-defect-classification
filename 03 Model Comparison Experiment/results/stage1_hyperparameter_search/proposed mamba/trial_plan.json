@@ -1,0 +1,236 @@
+{
+  "architecture": "proposed",
+  "n_trials": 20,
+  "search_seed": 100,
+  "train_seed": 42,
+  "active_parameters": [
+    "LR",
+    "WEIGHT_DECAY",
+    "DROPOUT",
+    "CNN_CHANNELS",
+    "D_MODEL",
+    "N_RADIAL_SECTORS"
+  ],
+  "trials": [
+    {
+      "trial": 1,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 8
+      }
+    },
+    {
+      "trial": 2,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.2,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 3,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 4,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.2,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 8
+      }
+    },
+    {
+      "trial": 5,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 6,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 7,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 16
+      }
+    },
+    {
+      "trial": 8,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 8
+      }
+    },
+    {
+      "trial": 9,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.001,
+        "DROPOUT": 0.2,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 10,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 4
+      }
+    },
+    {
+      "trial": 11,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 8
+      }
+    },
+    {
+      "trial": 12,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 16
+      }
+    },
+    {
+      "trial": 13,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 14,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 8
+      }
+    },
+    {
+      "trial": 15,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 64,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 16,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 64,
+        "N_RADIAL_SECTORS": 16
+      }
+    },
+    {
+      "trial": 17,
+      "config": {
+        "LR": 0.0005,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 18,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 48,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 19,
+      "config": {
+        "LR": 0.0002,
+        "WEIGHT_DECAY": 0.0001,
+        "DROPOUT": 0.1,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 96,
+        "N_RADIAL_SECTORS": 12
+      }
+    },
+    {
+      "trial": 20,
+      "config": {
+        "LR": 0.0001,
+        "WEIGHT_DECAY": 1e-05,
+        "DROPOUT": 0.3,
+        "CNN_CHANNELS": 32,
+        "D_MODEL": 128,
+        "N_RADIAL_SECTORS": 4
+      }
+    }
+  ]
+}

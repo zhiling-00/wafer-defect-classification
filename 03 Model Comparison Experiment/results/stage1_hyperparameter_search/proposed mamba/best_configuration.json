@@ -1,0 +1,19 @@
+{
+  "architecture": "proposed",
+  "architecture_note": "Image classifier",
+  "best_trial": 12,
+  "training_seed": 42,
+  "search_seed": 100,
+  "validation_macro_f1": 0.9876086758539595,
+  "validation_accuracy": 0.9875482286916871,
+  "best_config": {
+    "LR": 0.0005,
+    "WEIGHT_DECAY": 0.0001,
+    "DROPOUT": 0.1,
+    "CNN_CHANNELS": 32,
+    "D_MODEL": 64,
+    "N_RADIAL_SECTORS": 16
+  },
+  "best_checkpoint": "/kaggle/working/stage1_seven_model_search/proposed/checkpoints/exp_12_proposed_trial_12_best.pth",
+  "n_trials": 20
+}
